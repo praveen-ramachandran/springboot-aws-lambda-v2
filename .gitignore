@@ -1,0 +1,69 @@
+# ===========================
+# Java / Spring / Maven
+# ===========================
+
+# Compiled output
+target/
+out/
+build/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Maven
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Logs
+*.log
+hs_err_pid*.log
+
+# Spring Boot
+spring.log
+
+# Environment / secrets — NEVER commit these
+.env
+.env.local
+.env.production
+application-local.properties
+application-local.yml
+application-prod.properties
+application-prod.yml
+**/secret*.properties
+**/secret*.yml
+
+# Docker
+.docker/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+
+# Test output
+test-results/
+surefire-reports/
